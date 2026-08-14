@@ -1,0 +1,41 @@
+{
+    "Main": {
+        "appicationName": "GenratedTestApplication",
+        "package": "com"
+    },
+    "pom": {
+        "groupId": "javacodemaker",
+        "artifactId": "javacodemaker",
+        "version": "1.0-SNAPSHOT",
+        "javaVersion": "24",
+        "springboot": "4.0.0-SNAPSHOT",
+        "description": "javacodemaker project for Spring Boot",
+        "dependencies": [
+            {
+                "name": "Spring Web",
+                "groupId": "org.springframework.boot",
+                "artifactId": "spring-boot-starter-web",
+                "version": ""
+            },
+            {
+                "name": "Spring Data JPA",
+                "groupId": "org.springframework.boot",
+                "artifactId": "spring-boot-starter-data-jpa",
+                "version": ""
+            }
+        ]
+    },
+    "dto": {
+        "package": "com/dto",
+        "elements": {
+            "DTO1": {
+                "name": "string",
+                "age": "int"
+            },
+            "DTO2": {
+                "name": "string",
+                "age": "int"
+            }
+        }
+    }
+}

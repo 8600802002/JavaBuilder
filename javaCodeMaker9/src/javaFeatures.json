@@ -1,0 +1,14 @@
+{
+  "package": "javaCodeMaker2",
+  "method": {
+    "methodName": "main",
+    "arguments":"",
+     "elements":{}
+  },
+  "if": {
+    "condition": "a > b",
+     "elements":{}
+  },
+  "String": "",
+  "variables": [{"name":"lavesh"}, {"name":"vijay"}, {"name":"navandar"}]
+}
